@@ -1,0 +1,154 @@
+body{
+    background-color: white;
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight:  bold;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.body_dark{
+    background-color: black;
+    color: white;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+.atas h1 {
+    color: white;
+}
+
+.tengah p {
+    color: white;
+    font-size: 40px;
+    margin-top: 2px;
+    position: relative;
+    top: 20px;
+}
+
+#hitam:hover {
+    background-color:gray;
+}
+
+#putih:hover {
+    background-color: gray;
+}
+
+
+
+#hitam {
+    /* background-color:black; */
+    font-size: 30px;
+    color: black;
+}
+
+
+#putih {
+    /* background-color: white; */
+    font-size: 20px;
+    color:black;
+}
+
+.body_dark #putih :hover {
+    background-color: darkslategrey;
+}
+.body_dark #putih :hover {
+    background-color: darkslategray;
+}
+
+.atas{
+    text-align: center;
+    background-color: darkgray;
+    border: 2px solid black;
+    border-radius: 15px;
+    margin: 20px auto;
+    width: 80%;
+    max-width: 2000px;
+    
+}
+
+
+.tengah{
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 2000px;
+    background-color: darkgray;
+    margin: 20px auto;
+    margin-top: 40px;
+    padding: 10px; 
+
+}
+
+
+button{
+    position: relative;
+    top: -20px;
+    margin-bottom: 0px;
+    margin-top: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 10px;
+    background-color:aqua ;
+}
+
+.body_dark .atas{
+    background-color: gray;
+    border: 2px solid white;
+}
+
+
+.body_dark .tengah{
+    background-color: gray;
+    border: 2px solid white;
+}
+
+.body_dark #hitam {
+    color: black;
+    font-size: 20px;
+}
+
+.body_dark #putih{
+    color: black;
+    font-size: 30px;
+}
+
+
+.body_dark .atas h1 {
+    color: black;
+}
+
+.body_dark .tengah p{
+    color: black;
+}
+
+
+.bawah{
+    text-align: center;
+    background-color: aqua;
+    width: 50%;
+    max-width: 2000px;
+    border-radius: 20px;
+    position: relative;
+    top: 20px;
+    margin: 20px auto;
+    outline: 2px solid black;
+    color: darkslategray;
+}
+
+.body_dark .bawah{
+    outline: 2px solid white;
+    color: black;
+    background-color: darkcyan;
+}
+
+.bawah p {
+    position: relative;
+    top: 7px;
+}
+
+.bawah span {
+    position: relative;
+    bottom: 7px;
+}

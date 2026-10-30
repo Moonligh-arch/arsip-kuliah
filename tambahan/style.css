@@ -545,9 +545,4 @@ body.dark-mode .log-info small {
     .modal-log {
         padding: 18px;
     }
-
-    .log-info {
-        align-items: flex-start;
-        flex-direction: column;
-    }
 }
